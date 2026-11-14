@@ -3,20 +3,20 @@ class Solution
     public List<List<Integer>> subsets(int[] nums) 
     {
         List<Integer> currentSubset=new ArrayList<>();
-        List<List<Integer>> result=new ArrayList<>();
-        generateSubset(nums,0,currentSubset,result);
-        return result;
+        List<List<Integer>> powerSet=new ArrayList<>();
+        generateSubsets(0,nums,currentSubset,powerSet);
+        return powerSet;
     }
-    public void generateSubset(int[] nums,int index,List<Integer> currentSubset,List<List<Integer>> result)
+    public void generateSubsets(int index,int[] nums,List<Integer> currentSubset,List<List<Integer>> powerSet) 
     {
         if(index>=nums.length)
         {
-            result.add(new ArrayList<> (currentSubset));
+            powerSet.add(new ArrayList<>(currentSubset));
             return ;
         }
         currentSubset.add(nums[index]);
-        generateSubset(nums,index+1,currentSubset,result);
+        generateSubsets(index+1,nums,currentSubset,powerSet);
         currentSubset.remove(currentSubset.size()-1);
-        generateSubset(nums,index+1,currentSubset,result);
-    } 
+        generateSubsets(index+1,nums,currentSubset,powerSet);
+    }
 }
