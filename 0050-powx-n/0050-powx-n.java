@@ -24,12 +24,12 @@ class Solution
         {
             return ans;
         }
-        // N is odd
+        // M is odd
         if(M%2==1)
         {
             ans=ans*x;
         }
-        // N is even
+        // M is even
         x=x*x;
         return pow(x,M/2,ans);
     }
