@@ -9,20 +9,24 @@ class Solution
     }
     public void generator(int []candidates,int target,List<Integer> currentSet,List<List<Integer>> powerSet,int index)
     {
-        if(index==candidates.length)
+        // if all elements are decided whether to pick or not 
+        if(index==candidates.length || target<0)
         {
+            // if the picked elements sum is equal to target
             if(target==0)
             {
                 powerSet.add(new ArrayList<>(currentSet));
             }
             return ;
         }
-        if(target>=0)
+        // picking the same element until the sum is greater then 0
+        if(candidates[index]<=target)
         {
             currentSet.add(candidates[index]);
             generator(candidates,target-candidates[index],currentSet,powerSet,index);
             currentSet.remove(currentSet.size()-1);
         }
+        // not picking the element and moving to the next index
         generator(candidates,target,currentSet,powerSet,index+1);
     }
 }
