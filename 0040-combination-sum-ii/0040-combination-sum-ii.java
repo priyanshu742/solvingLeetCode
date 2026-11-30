@@ -10,7 +10,8 @@ class Solution
     }
     public void generator(int []candidates,int target,List<Integer> currentSet,List<List<Integer>> powerSet,int index)
     {
-        if(index==candidates.length || target<0)
+        // if all the elements are decided whether to pick or not or if the sum has exceeded the target
+        if(index==candidates.length || target<=0)
         {
             if(target==0)
             {
@@ -18,9 +19,12 @@ class Solution
             }
             return ;
         }
+        // picking up a element
         currentSet.add(candidates[index]);
         generator(candidates,target-candidates[index],currentSet,powerSet,index+1);
+        // not picking up a element
         currentSet.remove(currentSet.size()-1);
+        // skipping those elements who are same with first element to avoid duplicates
         while(index<candidates.length-1 && candidates[index]==candidates[index+1])
         {
             index++;
