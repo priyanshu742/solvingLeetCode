@@ -10,18 +10,16 @@ class Solution
     }
     public void generator(int nums[],List<Integer> currentSet,List<List<Integer>> powerSet,int index)
     {
-        if(index==nums.length)
+        powerSet.add(new ArrayList<>(currentSet));
+        for(int i=index;i<nums.length;i++)
         {
-            powerSet.add(new ArrayList<>(currentSet));
-            return ;
+            if(i>index && nums[i]==nums[i-1])
+            {
+                continue;
+            }
+            currentSet.add(nums[i]);
+            generator(nums,currentSet,powerSet,i+1);
+            currentSet.remove(currentSet.size()-1);
         }
-        currentSet.add(nums[index]);
-        generator(nums,currentSet,powerSet,index+1);
-        currentSet.remove(currentSet.size()-1);
-        while(index<nums.length-1 && nums[index]==nums[index+1])
-        {
-            index++;
-        }
-        generator(nums,currentSet,powerSet,index+1);
     }
 }
