@@ -4,25 +4,30 @@ class Solution
     {
         List<String> currentSet=new ArrayList<>();
         List<List<String>> powerSet=new ArrayList<>();
-        generator(s,currentSet,powerSet,0);
+        generator(s,currentSet,powerSet,0,0);
         return powerSet;
     }
-    public void generator(String s,List<String> currentSet,List<List<String>> powerSet,int index)
+    public void generator(String s,List<String> currentSet,List<List<String>> powerSet,int start,int end)
     {
-        if(index==s.length())
+        // reached the end of the string
+        if(end==s.length())
         {
-            powerSet.add(new ArrayList<>(currentSet));
+            // only add if the characters are cleanly partitioned (start caught up to end)
+            if(start==s.length())
+            {
+                powerSet.add(new ArrayList<>(currentSet));
+            }
             return ;
         }
-        for(int i=index;i<s.length();i++)
+        // only cut if (start,end) is a Palindrome
+        if(isPalindrome(s,start,end))
         {
-            if(isPalindrome(s,index,i))
-            {
-                currentSet.add(s.substring(index,i+1));
-                generator(s,currentSet,powerSet,i+1);
-                currentSet.remove(currentSet.size()-1);
-            }
+            currentSet.add(s.substring(start,end+1));
+            generator(s,currentSet,powerSet,end+1,end+1); // start from substring
+            currentSet.remove(currentSet.size()-1);
         }
+        // not pick
+        generator(s,currentSet,powerSet,start,end+1); 
     }
     public boolean isPalindrome(String str,int start,int end)
     {
