@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/priyanshu742/solvingLeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/priyanshu742/solvingLeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/priyanshu742/solvingLeetCode/tree/master/0035-search-insert-position) |
+| [0037-sudoku-solver](https://github.com/priyanshu742/solvingLeetCode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/priyanshu742/solvingLeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/priyanshu742/solvingLeetCode/tree/master/0040-combination-sum-ii) |
 | [0048-rotate-image](https://github.com/priyanshu742/solvingLeetCode/tree/master/0048-rotate-image) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/priyanshu742/solvingLeetCode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/priyanshu742/solvingLeetCode/tree/master/0013-roman-to-integer) |
+| [0037-sudoku-solver](https://github.com/priyanshu742/solvingLeetCode/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/priyanshu742/solvingLeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/priyanshu742/solvingLeetCode/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/priyanshu742/solvingLeetCode/tree/master/0205-isomorphic-strings) |
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/priyanshu742/solvingLeetCode/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/priyanshu742/solvingLeetCode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/priyanshu742/solvingLeetCode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/priyanshu742/solvingLeetCode/tree/master/0073-set-matrix-zeroes) |
@@ -290,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/priyanshu742/solvingLeetCode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/priyanshu742/solvingLeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/priyanshu742/solvingLeetCode/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/priyanshu742/solvingLeetCode/tree/master/0078-subsets) |
@@ -301,4 +305,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/priyanshu742/solvingLeetCode/tree/master/0079-word-search) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/priyanshu742/solvingLeetCode/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/priyanshu742/solvingLeetCode/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
