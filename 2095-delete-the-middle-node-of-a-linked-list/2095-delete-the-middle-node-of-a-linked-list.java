@@ -12,22 +12,31 @@ class Solution
 {
     public ListNode deleteMiddle(ListNode head) 
     {
-        // optimal
         if(head==null || head.next==null) // if the LL is empty or has one node
         {
             return null;
         }
-        ListNode slow=head;  // moves one step
-        ListNode fast=head;  // moves two step
-        fast=head.next.next; // skipping the first iteration for slow to stop one node before midddle node 
-        while(fast!=null && fast.next!=null) // traverses until the fastpointer reaches the last node(in odd LL) or null(in even LL) and slowPointer reaches one node before middle node
+        int count=0; // counts the length of LL
+        ListNode temp=head; // iterator
+        while(temp!=null) // travereses the entire LL
         {
-            slow=slow.next; // one step
-            fast=fast.next.next; // two steps
+            count++;
+            temp=temp.next;
         }
-        ListNode midDelNode=slow.next; // middleNode
-        slow.next=midDelNode.next;  // connecting the backNode to the front node
-        midDelNode.next=null; // disconnecting the deletedMiddle node(not necessary)
+        int mid=count/2; // node before the middleNode
+        temp=head; // reinitialising
+        while(temp!=null)
+        {
+            mid--;
+            if(mid==0) // node before the middleNode
+            {
+                ListNode midDelNode=temp.next; // deletedMiddle
+                temp.next=midDelNode.next; // connecting the backNode to the front node
+                midDelNode.next=null; // disconnecting the deletedMiddle node(not necessary)
+                break;
+            }
+            temp=temp.next;
+        }
         return head;
     }
 }
