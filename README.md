@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/priyanshu742/solvingLeetCode/tree/master/0050-powx-n) |
+| [0234-palindrome-linked-list](https://github.com/priyanshu742/solvingLeetCode/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/priyanshu742/solvingLeetCode/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/priyanshu742/solvingLeetCode/tree/master/1922-count-good-numbers) |
 ## Memoization
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/priyanshu742/solvingLeetCode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/priyanshu742/solvingLeetCode/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/priyanshu742/solvingLeetCode/tree/master/0189-rotate-array) |
+| [0234-palindrome-linked-list](https://github.com/priyanshu742/solvingLeetCode/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/priyanshu742/solvingLeetCode/tree/master/0344-reverse-string) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/priyanshu742/solvingLeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/priyanshu742/solvingLeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/priyanshu742/solvingLeetCode/tree/master/0234-palindrome-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/priyanshu742/solvingLeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/priyanshu742/solvingLeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
@@ -317,5 +320,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/priyanshu742/solvingLeetCode/tree/master/0234-palindrome-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/priyanshu742/solvingLeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 <!---LeetCode Topics End-->
