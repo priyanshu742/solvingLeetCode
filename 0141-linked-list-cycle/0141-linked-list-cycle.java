@@ -13,17 +13,19 @@ class Solution
 {
     public boolean hasCycle(ListNode head) 
     {
-        ListNode slow=head;
-        ListNode fast=head;
-        while(fast!=null && fast.next!=null)
+        Map<ListNode,Integer> hash=new HashMap<>();
+        ListNode temp=head;
+        while(temp!=null)
         {
-            slow=slow.next;
-            fast=fast.next.next;
-            if(slow==fast)
+            hash.put(temp,hash.getOrDefault(temp,0)+1);
+            if(hash.get(temp)>=2)
             {
                 return true;
             }
+            temp=temp.next;
+           
         }
         return false;
+
     }
 }
