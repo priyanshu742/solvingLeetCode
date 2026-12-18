@@ -16,44 +16,24 @@ class Solution
         { 
             return head;
         }
-        int length=findLength(head);
+        int length=1;
+        ListNode tail=head;
+        while(tail.next!=null)
+        {
+            length++;
+            tail=tail.next;
+        }
         k=k%length;
         if(k==0)
         {
             return head;
         }
-        ListNode temp=head;
-        ListNode kthNode=find(head,length-k);
-        if(kthNode==null)
-        {
-            return head;
-        }
-        ListNode nextNode=kthNode.next;
-        kthNode.next=null;
-        reverseLL(head);
-        head=kthNode;
-        ListNode prevLast=temp;
-        ListNode tail=reverseLL(nextNode);
-        prevLast.next=tail;
-        return reverseLL(head);
-    }
-    public ListNode findTail(ListNode temp)
-    {
-        while(temp.next!=null)
-        {
-            temp=temp.next;
-        }
-        return temp;
-    }
-    public int findLength(ListNode temp)
-    {
-        int count=0;
-        while(temp!=null)
-        {
-            count++;
-            temp=temp.next;
-        }
-        return count;
+        tail.next=head;
+        int pos=length-k;
+        ListNode newTail=find(head,pos);
+        head=newTail.next;
+        newTail.next=null;
+        return head;
     }
     public ListNode find(ListNode temp,int k)
     {
@@ -64,18 +44,5 @@ class Solution
             temp=temp.next;
         }
         return temp;
-    }
-    public ListNode reverseLL(ListNode head)
-    {
-        ListNode current=head;
-        ListNode back=null;
-        while(current!=null)
-        {
-            ListNode front=current.next;
-            current.next=back;
-            back=current;
-            current=front;
-        }
-        return back;
-    }  
+    } 
 }
