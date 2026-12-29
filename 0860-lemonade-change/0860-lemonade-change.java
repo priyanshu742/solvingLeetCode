@@ -8,7 +8,6 @@ class Solution
         }
         int fives=0;
         int tens=0;
-        int twentys=0;
         for(int i=0;i<bills.length;i++)
         {
             if(bills[i]==5)
@@ -29,7 +28,6 @@ class Solution
             }
             else
             {
-                twentys++;
                 if(fives>0 && tens>0)
                 {
                     fives--;
